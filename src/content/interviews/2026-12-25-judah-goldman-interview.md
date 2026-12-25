@@ -1,5 +1,5 @@
 ---
-name: Judah Goldman interview
+name: Judah Goldman
 publishedAt: 2026-12-24
 portrait: /images/interviews/Judah_Goldman_headshot_enhanced.jpg
 excerpt: Read about how Judah sees the Judaism he was raised with in a new light
